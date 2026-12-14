@@ -22,8 +22,8 @@ from aiogram.types import (
 from dotenv import load_dotenv
 
 load_dotenv()
-BOT_TOKEN = os.getenv("9009468223:AAEwvmu2OeYXIDTha54uvxlMqgvbd4O9j04", "").strip()
-ADMIN_IDS = {int(item.strip()) for item in os.getenv("7740552653", "").split(",") if item.strip().isdigit()}
+BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+ADMIN_IDS = {int(item.strip()) for item in os.getenv("ADMIN_IDS", "").split(",") if item.strip().isdigit()}
 DATABASE_PATH = os.getenv("DATABASE_PATH", "tanishuv.sqlite3")
 FREE_DAILY_LIKES = max(0, int(os.getenv("FREE_DAILY_LIKES", "20")))
 ANONYMOUS_CHAT_ENABLED = os.getenv("ANONYMOUS_CHAT_ENABLED", "true").lower() in {"1", "true", "yes"}
